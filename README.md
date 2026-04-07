@@ -1,4 +1,4 @@
-# Hi, I'm Manizha
+# Hi, I'm Mani
 
 I am a Senior Quality Engineer with experience in manual testing, API testing, and UI automation using Playwright with TypeScript.
 
